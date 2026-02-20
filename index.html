@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Swadh Vaibhav Enterprises - Building Dreams and Renovating Lives</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@700;800;900&display=swap"
+        rel="stylesheet">
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <!-- Placeholder for FontAwesome, might need to use a CDN or local icons if this fails -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <header id="header">
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    <!-- SVG Logo: Bold Montserrat SV with house silhouette & drop shadow -->
+                    <svg class="logo-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 100" width="115"
+                        height="75">
+                        <defs>
+                            <filter id="logo-shadow" x="-15%" y="-15%" width="140%" height="150%">
+                                <feDropShadow dx="1" dy="2" stdDeviation="2.5" flood-color="rgba(0,100,100,0.28)" />
+                            </filter>
+                        </defs>
+                        <!-- House silhouette (light grey, background) -->
+                        <polygon points="75,6 14,46 136,46" fill="#DCDCDC" />
+                        <rect x="22" y="43" width="106" height="54" fill="#DCDCDC" rx="3" />
+                        <rect x="58" y="64" width="24" height="33" fill="#C8C8C8" rx="3" />
+                        <rect x="30" y="53" width="18" height="13" fill="#C8C8C8" rx="2" />
+                        <rect x="102" y="53" width="18" height="13" fill="#C8C8C8" rx="2" />
+                        <!-- Bold SV text -->
+                        <text x="75" y="84" text-anchor="middle" font-family="Montserrat, Poppins, Arial, sans-serif"
+                            font-weight="800" font-size="58" fill="#006666" filter="url(#logo-shadow)"
+                            letter-spacing="3">SV</text>
+                    </svg>
+                    <h1>Swadh Vaibhav</h1>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#contact" class="btn-contact">Contact</a></li>
+                </ul>
+                <div class="hamburger">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Swadh Vaibhav Enterprises</h1>
+            <p class="tagline">Building Dreams and Renovating Lives</p>
+            <p class="hero-desc">We provide reliable construction and renovation solutions with a strong focus on
+                quality, safety, and client satisfaction.</p>
+            <div class="hero-buttons">
+                <a href="#contact" class="btn btn-primary">Get a Quote</a>
+                <a href="#projects" class="btn btn-secondary">View Projects</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="section">
+        <div class="container">
+            <h2 class="section-title">Our Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-image" style="background-image: url('images/img-construction.jpg');"
+                        id="img-construction"></div>
+                    <div class="service-info">
+                        <h3>Construction</h3>
+                        <p>Residential and commercial construction with quality materials and structural reliability.
+                        </p>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-image" style="background-image: url('images/img-renovation.webp');"
+                        id="img-renovation"></div>
+                    <div class="service-info">
+                        <h3>Renovation</h3>
+                        <p>Complete renovation solutions to modernize and improve existing spaces.</p>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-image" style="background-image: url('images/img-interiors.webp');"
+                        id="img-interiors"></div>
+                    <div class="service-info">
+                        <h3>Interiors</h3>
+                        <p>Interior works designed for comfort, functionality, and visual appeal.</p>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-image" style="background-image: url('images/img-furniture.jpg');"
+                        id="img-furniture"></div>
+                    <div class="service-info">
+                        <h3>Furniture</h3>
+                        <p>Custom furniture solutions to match space and usage requirements.</p>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-image" style="background-image: url('images/img-electrical.jpg');"
+                        id="img-electrical"></div>
+                    <div class="service-info">
+                        <h3>Electrical & Plumbing</h3>
+                        <p>Safe and professional electrical wiring and plumbing services.</p>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-image" style="background-image: url('images/img-cleaning.jpg');"
+                        id="img-cleaning"></div>
+                    <div class="service-info">
+                        <h3>Deep Cleaning</h3>
+                        <p>Thorough cleaning services for homes, offices, and project sites.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Our Projects</h2>
+            <p class="section-intro">Our projects reflect our commitment to quality, precision, and professional
+                execution across residential and commercial spaces.</p>
+
+            <div class="projects-wrapper">
+                <div class="project-column">
+                    <h3>Completed Projects</h3>
+                    <ul class="project-list">
+                        <li><i class="fas fa-check-circle"></i> Himagiri Library in Navy Children School, Visakhapatnam
+                        </li>
+                        <li><i class="fas fa-check-circle"></i> Prema Hospital, Gambiram</li>
+                        <li><i class="fas fa-check-circle"></i> Pantry in NCS(V)</li>
+                        <li><i class="fas fa-check-circle"></i> CCTV camera fixing and wirelaying for Dolphin Hill
+                            Residential Area</li>
+                    </ul>
+                </div>
+                <div class="project-column">
+                    <h3>Ongoing Projects</h3>
+                    <ul class="project-list ongoing">
+                        <li><i class="fas fa-tools"></i> Staff Room in NCS(V)</li>
+                        <li><i class="fas fa-tools"></i> Admin Office in NCS(V)</li>
+                        <li><i class="fas fa-tools"></i> Cafeteria in NCS(V)</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">About Us</h2>
+            <div class="about-content">
+                <p>At <strong>Swadh Vaibhav Enterprises</strong>, our work is driven by a strong commitment to client
+                    satisfaction and project excellence. We strive to deliver high-quality construction solutions while
+                    maintaining strict standards of safety, reliability, and efficiency.</p>
+                <p>Each project is executed with professionalism, transparency, and close attention to client
+                    requirements, ensuring consistent results and long-term value. Our objective is to provide strong
+                    and dependable structures through honest and professional service.</p>
+                <p class="location"><i class="fas fa-map-marker-alt"></i> Based in Visakhapatnam, serving residential
+                    and commercial clients.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section bg-dark">
+        <div class="container">
+            <h2 class="section-title text-white">Contact Us</h2>
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <p>Contact Swadh Vaibhav Enterprises today to discuss your construction and renovation requirements.
+                    </p>
+                    <div class="contact-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <span>+91 7036201852</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>swadhvaibhaventerprises@gmail.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Visakhapatnam</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Swadh Vaibhav Enterprises. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
